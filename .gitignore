@@ -1,8 +1,16 @@
-# .gitignore
+# Dependencies and generated files
 node_modules/
 dist/
+target/
+*.log
+
+# Local configuration
 .env
+.env.*
+!.env.example
+
+# Editor and operating system files
 .idea/
 .vscode/
-*.log
-target/
+.DS_Store
+Thumbs.db
